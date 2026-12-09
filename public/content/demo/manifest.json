@@ -1,0 +1,20 @@
+{
+  "title": "LiteStory Demo",
+  "start": "start",
+  "scripts": [
+    "scripts/main.ls",
+    "scripts/branches.ls",
+    "scripts/finale.ls"
+  ],
+  "assets": {
+    "classroom": "assets/classroom.svg",
+    "alice": "assets/alice.svg",
+    "bob": "assets/bob.svg",
+    "theme": "assets/theme.wav"
+  },
+  "ui": {
+    "accent": "#ffd27a",
+    "speakerColor": "#ffd27a"
+  },
+  "lua": []
+}

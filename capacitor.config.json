@@ -1,0 +1,11 @@
+{
+  "appId": "dev.litestory.app",
+  "appName": "LiteStory",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#05060a"
+  }
+}
